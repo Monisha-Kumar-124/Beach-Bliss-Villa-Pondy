@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF7F2;
+  --color-sand: #F2ECE2;
+  --color-sand-deep: #E7DED0;
+  --color-stone: #D8CFC2;
+  --color-ocean: #0E2A3A;
+  --color-ocean-light: #193E52;
+  --color-sea: #3D6B66;
+  --color-sea-soft: #E9F0EE;
+  --color-ink: #18242B;
+  --color-muted: #56636B;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-sea);
+    outline-offset: 2px;
+  }
+}
+
+.editorial-rule {
+  height: 1px;
+  background-color: var(--color-stone);
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-sea);
+}
+
+.image-frame {
+  overflow: hidden;
+  background-color: var(--color-sand);
+}
+
+.image-frame img {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.image-frame:hover img {
+  transform: scale(1.035);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .image-frame img {
+    transition: none;
+  }
+  .image-frame:hover img {
+    transform: none;
+  }
+}
