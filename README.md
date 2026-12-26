@@ -2,6 +2,8 @@
 
 A luxury coastal hospitality website concept built for **Beach Bliss Villas | Private & Clean (Whole Place)** in **Kottakuppam, Pondicherry, India**.
 
+**Live Demo:** https://beach-bliss-villas-847005655497.asia-south1.run.app
+
 > **Client Demonstration Notice:** This project uses verified public business details and publicly accessible property photographs documented in [`PROPERTY_RESEARCH.md`](./PROPERTY_RESEARCH.md) and [`IMAGE_SOURCES.md`](./IMAGE_SOURCES.md). Final pricing, house rules, official email/social links, and image usage rights should be confirmed with the property owner before live commercial launch.
 
 ---
@@ -83,6 +85,8 @@ From there, the owner can update:
 ## Deployment
 
 ### Google Cloud Run (Recommended)
+**Current Service URL:** https://beach-bliss-villas-847005655497.asia-south1.run.app
+
 1. Build the production bundle (embeds `VITE_*` variables):
    ```bash
    npm run build
